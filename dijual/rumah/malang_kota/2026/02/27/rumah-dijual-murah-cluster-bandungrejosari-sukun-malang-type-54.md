@@ -1,6 +1,6 @@
-# Rumah Dijual Murah Cluster Bandungrejosari Sukun Malang Type 54
+# Rumah Dijual Murah Cluster Bandungrejosari Sukun Kota Malang Type 54
 
-> Dijual Rumah Type 54 di Cluster Bandungrejosari, Sukun, Malang. Luas Tanah 96m², SHM, 2 KT, 1 KM, Carport. Harga 650 Juta Nego. Langsung Pemilik, Siap Huni!
+> Dijual Rumah Type 54 di Cluster Bandungrejosari, Sukun, Kota Malang. Luas Tanah 96m², SHM, 2 KT, 1 KM, Carport. Harga 650 Juta Nego. Langsung Pemilik, Siap Huni!
 
 > Last updated: 2026-02-27
 
@@ -179,7 +179,7 @@
     </div>
     
     <div class="image-container">
-        <img src="/assets/img/rumah/tampak-depan.webp" alt="Rumah Dijual Tampak Depan Perum Bale Bale Cluster Bandungrejosari Malang" class="main-image">
+        <img src="/assets/img/rumah/tampak-depan.webp" alt="rumah di jual Kota Malang Butuh Uang" class="main-image">
         <div class="price-tag">
             650 Juta
             <div class="price-note">NEGO • Siap Huni</div>
@@ -198,7 +198,7 @@
                     <div class="gallery-label">Teras</div>
                 </div>
                 <div class="gallery-item">
-                    <img src="/assets/img/rumah/kamar_tidur.webp" alt="Kamar Tidur Rumah Malang">
+                    <img src="/assets/img/rumah/kamar_tidur.webp" alt="Kamar Tidur Rumah dijual Malang Kota">
                     <div class="gallery-label">Kamar Tidur</div>
                 </div>
                 <div class="gallery-item">
