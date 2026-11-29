@@ -24,7 +24,7 @@ author: Irene Natadihardja
 description: Investasi aman di Malang Kota dengan tanah kavling 790 m² SHM di Bandungrejosari, Sukun. Aset nyata di tengah ketidakpastian ekonomi. Mepet perumahan, view gunung, greenhouse 6x12, sumur bor, gazebo. Cocok untuk kavlingan, kolam renang, perikanan, agrowisata. Hubungi pemilik langsung!
 keywords:
 - investasi aman Malang
-- tanah murah Malang
+- tanah murah Kota Malang
 - investasi tanah Malang
 - jual tanah Kota Malang
 - tanah SHM siap bangun Malang

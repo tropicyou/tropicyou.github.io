@@ -1,6 +1,5 @@
 ---
-title: Flash Sale! Rumah Strategis 4 Kamar di Kemantren, Sukun, Malang – SHM, 1,35
-  M
+title: Flash Sale! Rumah Strategis 4 Kamar di Kemantren, Sukun, Malang – SHM, 1,35M
 layout: post
 category:
 - dijual
