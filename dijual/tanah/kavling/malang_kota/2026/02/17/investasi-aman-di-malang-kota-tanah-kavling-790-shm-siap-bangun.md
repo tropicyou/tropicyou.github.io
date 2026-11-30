@@ -74,7 +74,7 @@ Siap Bangun
 
 Listrik
 
-450 VA
+900 VA
 
 ## Investasi Aman di Malang Kota – Peluang Emas di Era Ekonomi Global yang Tidak Menentu
 

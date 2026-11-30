@@ -174,7 +174,7 @@
             </div>
             <div class="spec-card">
                 <div class="spec-label">Listrik</div>
-                <div class="spec-value">450 VA</div>
+                <div class="spec-value">900 VA</div>
             </div>
         </div>
         
@@ -190,7 +190,7 @@
             </ul>
             <p><strong>Keunggulan lokasi:</strong> Mepet perumahan padat penduduk, dekat dengan akses jalan utama, dan dikelilingi pemandangan sawah serta gunung yang asri. Jarak tempuh ke pusat kota Malang hanya sekitar 15-20 menit, dekat dengan kampus, rumah sakit, dan pusat perbelanjaan.</p>
             <p><strong>Fasilitas lengkap</strong> yang sudah ada di atas tanah: greenhouse 6x12 meter siap pakai, sumur bor kedalaman 32 meter dengan pompa submersible 1/2 PK (debit air melimpah), gazebo untuk bersantai, gudang penyimpanan alat, serta lokasi yang mepet kali utama di sebelah timur sebagai sumber air alami.</p>
-            <p><strong>Mengapa memilih tanah ini?</strong> Harga kompetitif (Rp 850 juta, bisa nego), tanpa perantara (langsung pemilik), listrik 450 VA terpasang, dan sertifikat SHM atas nama pribadi (aman dan legal). Cocok untuk Anda yang mencari <strong>tanah kavling di Malang Kota</strong> dengan harga terjangkau namun fasilitas lengkap.</p>
+            <p><strong>Mengapa memilih tanah ini?</strong> Harga kompetitif (Rp 850 juta, bisa nego), tanpa perantara (langsung pemilik), listrik 900 VA terpasang, dan sertifikat SHM atas nama pribadi (aman dan legal). Cocok untuk Anda yang mencari <strong>tanah kavling di Malang Kota</strong> dengan harga terjangkau namun fasilitas lengkap.</p>
         </div>
         
         <div class="section-title">
@@ -375,7 +375,7 @@ Siap Bangun
 
 Listrik
 
-450 VA
+900 VA
 
 ## Investasi Aman di Malang Kota – Peluang Emas di Era Ekonomi Global yang Tidak Menentu
 
@@ -2604,7 +2604,7 @@ Comments
 
 # Green House Organik
 
-> Last updated: 2026-11-29
+> Last updated: 2026-11-30
 
 Green house siap pakai di lahan kavling Bandungrejosari, cocok untuk:
 
@@ -2620,7 +2620,7 @@ Dilengkapi dengan sumur bor 32 meter dan pompa submersible, memastikan pasokan a
 
 # Portfolio Seni Alvida: Karya Sekolah
 
-> Last updated: 2026-11-29
+> Last updated: 2026-11-30
 
 <h2 style="color: #67ff35;"> Portofolio Seni Alvida: Perjalanan Kreatif di Bangku Sekolah</h2>
 
@@ -2714,7 +2714,7 @@ Terima kasih telah melihat karya-karya saya. Kritik dan saran sangat saya harapk
 
 # Rajutan Custom (Crochet)
 
-> Last updated: 2026-11-29
+> Last updated: 2026-11-30
 
 Kami menerima pesanan berbagai kerajinan rajutan tangan dengan kualitas premium:
 
@@ -2730,7 +2730,7 @@ Bahan pilihan, rapi, dan bisa request desain sendiri. Proses pengerjaan 3-7 hari
 
 # Resep Kuliner Nusantara
 
-> Last updated: 2026-11-29
+> Last updated: 2026-11-30
 
 Kami mendokumentasikan dan membagikan resep-resep warisan keluarga dari berbagai daerah di Indonesia. Semua resep sudah diuji coba dan mudah diikuti.
 
@@ -2747,7 +2747,7 @@ Tunggu update resep baru setiap minggu!
 
 # Suasana Lahan
 
-> Last updated: 2026-11-29
+> Last updated: 2026-11-30
 
 description: "Lokasi strategis di Bandungrejosari, Sukun, Malang Kota. Mepet perumahan padat, cocok untuk investasi atau hunian."
 details:
@@ -2779,7 +2779,7 @@ details:
 
 # Tanah Untuk Kavling Malang Kota
 
-> Last updated: 2026-11-29
+> Last updated: 2026-11-30
 
 🚀 **PENAWARAN TERBATAS – LANGSUNG PEMILIK, TANPA PERANTARA**
 
@@ -2840,14 +2840,14 @@ Hubungi pemilik langsung untuk survey lokasi atau negosiasi harga:
 
 # About
 
-> Last updated: 2026-11-29
+> Last updated: 2026-11-30
 
 Kenapa TropicYou Hadir?
 Di tengah hiruk-pikuk kota, TropicYou hadir sebagai ruang untuk kembali terhubung dengan alam dan karya tangan. Kami percaya bahwa hidup berkualitas tidak selalu tentang kecepatan, tapi juga tentang kemampuan menikmati proses: berkebun, memasak, berkarya, dan berinvestasi untuk masa depan.
 
 ---
 
-> Last updated: 2026-11-29
+> Last updated: 2026-11-30
 
 ## Program Unggulan Kami
 
@@ -2875,7 +2875,7 @@ Di tengah hiruk-pikuk kota, TropicYou hadir sebagai ruang untuk kembali terhubun
 
 ---
 
-> Last updated: 2026-11-29
+> Last updated: 2026-11-30
 
 <!DOCTYPE html>
 <html>
@@ -2978,7 +2978,7 @@ Di tengah hiruk-pikuk kota, TropicYou hadir sebagai ruang untuk kembali terhubun
 
 > Kebijakan pengembalian barang dan refund untuk pembelian properti, produk herbal, dan barang lainnya di TropicYou. Baca syarat dan ketentuan sebelum membeli.
 
-> Last updated: 2026-11-29
+> Last updated: 2026-11-30
 
 # Kebijakan Pengembalian Barang & Refund
 

@@ -168,7 +168,7 @@
             </div>
             <div class="spec-card">
                 <div class="spec-label">Listrik</div>
-                <div class="spec-value">450 VA</div>
+                <div class="spec-value">900 VA</div>
             </div>
         </div>
         
@@ -184,7 +184,7 @@
             </ul>
             <p><strong>Keunggulan lokasi:</strong> Mepet perumahan padat penduduk, dekat dengan akses jalan utama, dan dikelilingi pemandangan sawah serta gunung yang asri. Jarak tempuh ke pusat kota Malang hanya sekitar 15-20 menit, dekat dengan kampus, rumah sakit, dan pusat perbelanjaan.</p>
             <p><strong>Fasilitas lengkap</strong> yang sudah ada di atas tanah: greenhouse 6x12 meter siap pakai, sumur bor kedalaman 32 meter dengan pompa submersible 1/2 PK (debit air melimpah), gazebo untuk bersantai, gudang penyimpanan alat, serta lokasi yang mepet kali utama di sebelah timur sebagai sumber air alami.</p>
-            <p><strong>Mengapa memilih tanah ini?</strong> Harga kompetitif (Rp 850 juta, bisa nego), tanpa perantara (langsung pemilik), listrik 450 VA terpasang, dan sertifikat SHM atas nama pribadi (aman dan legal). Cocok untuk Anda yang mencari <strong>tanah kavling di Malang Kota</strong> dengan harga terjangkau namun fasilitas lengkap.</p>
+            <p><strong>Mengapa memilih tanah ini?</strong> Harga kompetitif (Rp 850 juta, bisa nego), tanpa perantara (langsung pemilik), listrik 900 VA terpasang, dan sertifikat SHM atas nama pribadi (aman dan legal). Cocok untuk Anda yang mencari <strong>tanah kavling di Malang Kota</strong> dengan harga terjangkau namun fasilitas lengkap.</p>
         </div>
         
         <div class="section-title">
