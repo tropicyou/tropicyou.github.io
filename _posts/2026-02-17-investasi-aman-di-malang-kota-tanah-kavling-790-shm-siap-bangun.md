@@ -215,7 +215,7 @@ keywords:
             </div>
             <div class="spec-card">
                 <div class="spec-label">Listrik</div>
-                <div class="spec-value">450 VA</div>
+                <div class="spec-value">900 VA</div>
             </div>
         </div>
         
