@@ -1,6 +1,6 @@
 # Green House Organik
 
-> Last updated: 2026-11-30
+> Last updated: 2026-12-03
 
 Green house siap pakai di lahan kavling Bandungrejosari, cocok untuk:
 

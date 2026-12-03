@@ -1,6 +1,6 @@
 # Tanah Untuk Kavling Malang Kota
 
-> Last updated: 2026-11-30
+> Last updated: 2026-12-03
 
 🚀 **PENAWARAN TERBATAS – LANGSUNG PEMILIK, TANPA PERANTARA**
 

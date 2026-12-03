@@ -1,6 +1,6 @@
-# TropicYou | Properti, & Produk Alami
+# Rumah & Tanah Dijual di Malang - Tropi.cyou
 
-> Komunitas kreatif & marketplace Malang. jual beli properti rumah tanah, produk herbal shampoo alami.
+> Temukan rumah & tanah dijual di Malang hanya di Tropi.cyou. Listing properti terbaru di lokasi strategis Kota Malang dengan informasi lengkap. Cek sekarang!
 
 - [llms-full.txt](/llms-full.txt): Complete contents of all pages
 

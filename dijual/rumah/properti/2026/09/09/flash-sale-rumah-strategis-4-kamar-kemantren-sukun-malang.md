@@ -4,7 +4,7 @@
 
 > Last updated: 2026-09-09
 
-Flash Sale! Rumah Strategis 4 Kamar di Kemantren, Sukun, Malang – SHM, 1,35M | TropicYou Properti, & Produk Alami
+Flash Sale! Rumah Strategis 4 Kamar di Kemantren, Sukun, Malang – SHM, 1,35M | Rumah & Tanah Dijual di Malang - Tropi.cyou
 
 09 September 2026
 
