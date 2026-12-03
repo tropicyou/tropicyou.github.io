@@ -1,8 +1,7 @@
-title: 'TropicYou | Properti, & Produk Alami'
+title: 'Rumah & Tanah Dijual di Malang - Tropi.cyou'
 name: TropicYou
 description: >-
-  Komunitas kreatif & marketplace Kota Malang. jual beli
-  properti & barang bekas (tanah, rumah).
+  Temukan rumah & tanah dijual di Malang hanya di Tropi.cyou. Listing properti terbaru di lokasi strategis Kota Malang dengan informasi lengkap. Cek sekarang!
 email: mail@tropi.cyou
 author: Admin TropicYou
 url: 'https://www.tropi.cyou'
@@ -11,16 +10,12 @@ date_format: '%d %B %Y'
 lang: id
 jekyll_aeo:
   llms_txt:
-    description: "Komunitas kreatif & marketplace Malang. jual beli properti rumah tanah, produk herbal shampoo alami."
-twitter_username: null
-facebook_username: null
-instagram_username: irenenatadihardja
-github_username: null
+    description: "Temukan rumah & tanah dijual di Malang hanya di Tropi.cyou. Listing properti terbaru di lokasi strategis Kota Malang dengan informasi lengkap. Cek sekarang!"
 paginate: 5
 paginate_path: '/artikel/page:num/'
 permalink: '/:categories/:year/:month/:day/:title/'
 disqus_comments: 'yes'
-disqus_shortname: glitche-jekyll-theme
+disqus_shortname: Tropic You
 formsubmit_email: mail@tropi.cyou
 collections:
   works:
