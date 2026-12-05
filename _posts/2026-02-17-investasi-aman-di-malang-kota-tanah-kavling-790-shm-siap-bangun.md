@@ -19,7 +19,7 @@ tags:
 - investasi aman
 date: '2026-02-17 03:29:03'
 image: assets/img/rumah/arah_timur.webp
-featured_image: assets/img/rumah/view_g-kawi_b2.webp
+featured_image: assets/img/tanah/Tanah_Dijual_Malang.webp
 author: Irene Natadihardja
 description: Investasi aman di Malang Kota dengan tanah kavling 790 m² SHM di Bandungrejosari, Sukun. Aset nyata di tengah ketidakpastian ekonomi. Mepet perumahan, view gunung, greenhouse 6x12, sumur bor, gazebo. Cocok untuk kavlingan, kolam renang, perikanan, agrowisata. Hubungi pemilik langsung!
 keywords:
@@ -125,7 +125,7 @@ keywords:
     </div>
     
     <div class="image-container">
-        <img src="/assets/img/rumah/view_g-kawi_b2.webp" alt="Greenhouse 6x12 meter dan pemandangan gunung di atas tanah kavling Malang Kota" class="main-image">
+        <img src="/assets/img/tanah/Tanah_Dijual_Malang.webp" alt="Greenhouse 6x12 meter dan pemandangan gunung di atas tanah kavling Malang Kota" class="main-image">
         <div class="price-tag">
             850 Juta
             <div class="price-note">NEGO • Tanpa Perantara</div>
@@ -315,7 +315,7 @@ keywords:
   "name": "Investasi Aman di Malang Kota – Tanah Kavling 790 m² SHM, Strategis, Siap Bangun",
   "url": "{{ site.url }}/dijual/tanah/kavling/2026/02/17/di-jual-tanah-untuk-kavling-strategis-di-malang-kota-siap-bangun/",
   "image": [
-    "{{ site.url }}/assets/img/rumah/view_g-kawi_b2.webp"
+    "{{ site.url }}/assets/img/tanah/Tanah_Dijual_Malang.webp"
   ],
   "description": "Investasi aman di Malang Kota dengan tanah kavling 790 m² SHM di Bandungrejosari, Sukun. Aset nyata di tengah ketidakpastian ekonomi. Mepet perumahan, view gunung, greenhouse 6x12, sumur bor, gazebo. Cocok untuk kavlingan, kolam renang, perikanan, agrowisata.",
   "brand": {
