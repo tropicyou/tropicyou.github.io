@@ -1,6 +1,6 @@
 # Resep Kuliner Nusantara
 
-> Last updated: 2026-12-03
+> Last updated: 2026-12-05
 
 Kami mendokumentasikan dan membagikan resep-resep warisan keluarga dari berbagai daerah di Indonesia. Semua resep sudah diuji coba dan mudah diikuti.
 

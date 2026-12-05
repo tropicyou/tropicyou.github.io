@@ -94,58 +94,68 @@
     </div>
     
     <div class="image-container">
-        <img src="/assets/img/rumah/view_g-kawi_b2.webp" alt="Greenhouse 6x12 meter dan pemandangan gunung di atas tanah kavling Malang Kota" class="main-image">
-        <div class="price-tag">
-            850 Juta
-            <div class="price-note">NEGO • Tanpa Perantara</div>
+    <img src="/assets/img/tanah/Tanah_SHM.webp" 
+         alt="Tanah SHM 790 m² siap bangun untuk kavling strategis di Bandungrejosari, Sukun, Malang Kota" 
+         class="main-image">
+    <div class="price-tag">
+        850 Juta
+        <div class="price-note">NEGO • Tanpa Perantara</div>
+    </div>
+</div>
+
+<div class="gallery-section">
+    <div class="section-title">
+        <i class="material-icons">photo_library</i>
+        Pemandangan Sekitar
+    </div>
+    <div class="gallery-grid">
+        <div class="gallery-item">
+            <img src="/assets/img/tanah/Cocok_untuk_lapangan_sport_center.webp" 
+                 alt="Lahan tanah kavling di Sukun Malang Kota yang cocok untuk lapangan sport center">
+            <div class="gallery-label">Green House</div>
+        </div>
+        <div class="gallery-item">
+            <img src="/assets/img/tanah/Jual_Tanah_Malang.webp" 
+                 alt="Tanah dijual di Malang Kota dengan pemandangan sawah dan gunung di sekitarnya">
+            <div class="gallery-label">Sawah & Gunung</div>
+        </div>
+        <div class="gallery-item">
+            <img src="/assets/img/tanah/Tanah_Dijual_Malang.webp" 
+                 alt="Tanah dijual di Bandungrejosari, Sukun, Malang Kota, dekat perumahan padat penduduk">
+            <div class="gallery-label">Perumahan</div>
+        </div>
+        <div class="gallery-item">
+            <img src="/assets/img/tanah/Tanah_Investasi_Malang.webp" 
+                 alt="Tanah investasi di Malang Kota dekat Perumahan Morse dan akses jalan strategis">
+            <div class="gallery-label">Perumahan Morse</div>
+        </div>
+        <div class="gallery-item">
+            <img src="/assets/img/tanah/Tanah_Murah_Siap_Bangun.webp" 
+                 alt="Tanah murah siap bangun di Sukun Malang Kota dekat Perumahan Griya Sukun">
+            <div class="gallery-label">Perumahan Griya Sukun</div>
+        </div>
+        <div class="gallery-item">
+            <img src="/assets/img/tanah/Cocok_untuk_Bangun_Gudang.webp" 
+                 alt="Tanah strategis cocok untuk bangun gudang dekat Perumahan Bale Bale, Malang Kota">
+            <div class="gallery-label">Perumahan Bale Bale</div>
+        </div>
+        <div class="gallery-item">
+            <img src="/assets/img/tanah/Tanah_Murah_Malang.webp" 
+                 alt="Tanah murah di Malang Kota dekat gerbang Perumahan Bale Bale">
+            <div class="gallery-label">Perumahan Bale Bale</div>
+        </div>
+        <div class="gallery-item">
+            <img src="/assets/img/tanah/Tanah_SHM.webp" 
+                 alt="Tanah SHM siap bangun dengan akses Jalan Tebo di Bandungrejosari, Sukun, Malang Kota">
+            <div class="gallery-label">Arah Jalan Tebo</div>
+        </div>
+        <div class="gallery-item">
+            <img src="/assets/img/tanah/Cocok_untuk_lapangan_sport_center.webp" 
+                 alt="Tanah mepet perumahan di Malang Kota yang cocok untuk lapangan sport center">
+            <div class="gallery-label">Mepet Perumahan</div>
         </div>
     </div>
-    
-    <div class="content">
-        <div class="gallery-section">
-            <div class="section-title">
-                <i class="material-icons">photo_library</i>
-                Pemandangan Sekitar
-            </div>
-            <div class="gallery-grid">
-                <div class="gallery-item">
-                    <img src="/assets/img/rumah/sawah_bale2.webp" alt="Green house 6x12 meter di atas tanah kavling Bandungrejosari">
-                    <div class="gallery-label">Green House</div>
-                </div>
-                <div class="gallery-item">
-                    <img src="/assets/img/rumah/view_gunung_kawi_b2.webp" alt="Pemandangan sawah dan gunung dari lokasi tanah dijual di Sukun Malang">
-                    <div class="gallery-label">Sawah & Gunung</div>
-                </div>
-                <div class="gallery-item">
-                    <img src="/assets/img/rumah/view_perumahan_PNS_kemantren.webp" alt="Perumahan padat di sekitar lokasi tanah strategis Malang Kota">
-                    <div class="gallery-label">Perumahan</div>
-                </div>
-<div class="gallery-item">
-                    <img src="/assets/img/rumah/perumahan_morse_jalan_tembus.webp" alt="Perumahan Morse di sekitar lokasi tanah strategis Malang Kota">
-                    <div class="gallery-label">Perumahan Morse</div>
-                </div>
-<div class="gallery-item">
-                    <img src="/assets/img/rumah/perum_griya_sukun.webp" alt="Perumahan Griya Sukun di sekitar lokasi tanah strategis Malang Kota">
-                    <div class="gallery-label">Perumahan griya sukun</div>
-                </div>
-<div class="gallery-item">
-                    <img src="/assets/img/rumah/pov_gerbang_bale2-1.webp" alt="Perumahan Bale Bale di sekitar lokasi tanah strategis Malang Kota">
-                    <div class="gallery-label">Perumahan Bale Bale</div>
-                </div>
-<div class="gallery-item">
-                    <img src="/assets/img/rumah/pov_gerbang_bale2-2.webp" alt="view gerbang perum Bale Bale sekitar lokasi tanah strategis Malang Kota">
-                    <div class="gallery-label">Perumahan Bale Bale</div>
-                </div>
-<div class="gallery-item">
-                    <img src="/assets/img/rumah/view_bts.webp" alt="Jalan Tebo akses lokasi tanah strategis Malang Kota">
-                    <div class="gallery-label">Arah Jalan Tebo</div>
-                </div>
-<div class="gallery-item">
-                    <img src="/assets/img/rumah/view_gerbang_b2.webp" alt="Perumahan mepet di sekitar lokasi tanah strategis Malang Kota">
-                    <div class="gallery-label">Mepet Perumahan</div>
-                </div>
-            </div>
-        </div>
+</div>
         
         <div class="highlight-box">
             <i class="material-icons">stars</i>
@@ -251,7 +261,7 @@
             <p style="margin-top: 10px; font-size: 13px; color: #555;">Lokasi strategis: dekat dengan perumahan warga, akses mudah ke Jl. Raya Bandungrejosari, 10 menit ke Universitas Muhammadiyah Malang, 15 menit ke pusat kota.</p>
         </div>
         
-        <div class="contact-section">
+<div class="contact-section">
             <div class="contact-title">Hubungi Langsung Pemilik</div>
             <a href="https://wa.me/6287765451798" class="wa-button" target="_blank">
                 <i class="material-icons">chat</i>
@@ -260,11 +270,9 @@
             <p style="margin-top: 12px; font-size: 13px; opacity: 0.9;">* Tanpa perantara, harga nego langsung pemilik</p>
         </div>
     </div>
-    
-    <div class="footer">
+<div class="footer">
         <p>© 2026 TropicYou • Tanah Kavling Malang Kota • SHM • Siap Bangun • Tanpa Perantara</p>
     </div>
-</div>
 
 <!-- SCHEMA JSON-LD UNTUK GOOGLE RICH SNIPPET -->
 <script type="application/ld+json">
@@ -272,9 +280,9 @@
   "@context": "https://schema.org/",
   "@type": "Product",
   "name": "Tanah Kavling Strategis 790m² Bandungrejosari Malang",
-  "url": "https://www.tropi.cyou/dijual/tanah/kavling/2026/02/17/di-jual-tanah-untuk-kavling-strategis-di-malang-kota-siap-bangun/",
+  "url": "https://www.tropi.cyou/dijual/tanah/malang_kota/2026/02/17/di-jual-tanah-untuk-kavling-strategis-di-malang-kota-siap-bangun/",
   "image": [
-    "https://www.tropi.cyou//assets/img/rumah/view_g-kawi_b2.webp"
+    "https://www.tropi.cyou/assets/img/tanah/Tanah_Dijual_Malang.webp"
   ],
   "description": "Tanah untuk kavling 790 m² SHM di Bandungrejosari, Sukun, Malang Kota. Mepet perumahan, ada greenhouse 6x12, sumur bor, gazebo.",
   "brand": {
@@ -283,7 +291,7 @@
   },
   "offers": {
     "@type": "Offer",
-    "url": "https://www.tropi.cyou/dijual/tanah/kavling/2026/02/17/di-jual-tanah-untuk-kavling-strategis-di-malang-kota-siap-bangun/",
+    "url": "https://www.tropi.cyou/dijual/tanah/malang_kota/2026/02/17/di-jual-tanah-untuk-kavling-strategis-di-malang-kota-siap-bangun/",
     "priceCurrency": "IDR",
     "price": "850000000",
     "priceValidUntil": "2026-12-31",
@@ -291,7 +299,7 @@
     "seller": {
       "@type": "Person",
       "name": "Hao",
-      "url": "https://www.tropi.cyou/contacts-image/"  // jika ada halaman kontak/profil
+      "url": "https://www.tropi.cyou/contacts-image/"
     }
   }  
 }
@@ -319,7 +327,7 @@ Investasi Aman di Malang Kota – Tanah Kavling 790 m² SHM, Strategis, Siap Ban
 
 _location\_on_Bandungrejosari, Sukun, Malang Kota
 
- ![Greenhouse 6x12 meter dan pemandangan gunung di atas tanah kavling Malang Kota](/assets/img/rumah/view_g-kawi_b2.webp)
+ ![Greenhouse 6x12 meter dan pemandangan gunung di atas tanah kavling Malang Kota](/assets/img/tanah/Tanah_Dijual_Malang.webp)
  850 Juta 
 NEGO • Tanpa Perantara
 
@@ -2604,7 +2612,7 @@ Comments
 
 # Green House Organik
 
-> Last updated: 2026-12-03
+> Last updated: 2026-12-05
 
 Green house siap pakai di lahan kavling Bandungrejosari, cocok untuk:
 
@@ -2620,7 +2628,7 @@ Dilengkapi dengan sumur bor 32 meter dan pompa submersible, memastikan pasokan a
 
 # Portfolio Seni Alvida: Karya Sekolah
 
-> Last updated: 2026-12-03
+> Last updated: 2026-12-05
 
 <h2 style="color: #67ff35;"> Portofolio Seni Alvida: Perjalanan Kreatif di Bangku Sekolah</h2>
 
@@ -2714,7 +2722,7 @@ Terima kasih telah melihat karya-karya saya. Kritik dan saran sangat saya harapk
 
 # Rajutan Custom (Crochet)
 
-> Last updated: 2026-12-03
+> Last updated: 2026-12-05
 
 Kami menerima pesanan berbagai kerajinan rajutan tangan dengan kualitas premium:
 
@@ -2730,7 +2738,7 @@ Bahan pilihan, rapi, dan bisa request desain sendiri. Proses pengerjaan 3-7 hari
 
 # Resep Kuliner Nusantara
 
-> Last updated: 2026-12-03
+> Last updated: 2026-12-05
 
 Kami mendokumentasikan dan membagikan resep-resep warisan keluarga dari berbagai daerah di Indonesia. Semua resep sudah diuji coba dan mudah diikuti.
 
@@ -2747,7 +2755,7 @@ Tunggu update resep baru setiap minggu!
 
 # Suasana Lahan
 
-> Last updated: 2026-12-03
+> Last updated: 2026-12-05
 
 description: "Lokasi strategis di Bandungrejosari, Sukun, Malang Kota. Mepet perumahan padat, cocok untuk investasi atau hunian."
 details:
@@ -2779,7 +2787,7 @@ details:
 
 # Tanah Untuk Kavling Malang Kota
 
-> Last updated: 2026-12-03
+> Last updated: 2026-12-05
 
 🚀 **PENAWARAN TERBATAS – LANGSUNG PEMILIK, TANPA PERANTARA**
 
@@ -2840,14 +2848,14 @@ Hubungi pemilik langsung untuk survey lokasi atau negosiasi harga:
 
 # About
 
-> Last updated: 2026-12-03
+> Last updated: 2026-12-05
 
 Kenapa TropicYou Hadir?
 Di tengah hiruk-pikuk kota, TropicYou hadir sebagai ruang untuk kembali terhubung dengan alam dan karya tangan. Kami percaya bahwa hidup berkualitas tidak selalu tentang kecepatan, tapi juga tentang kemampuan menikmati proses: berkebun, memasak, berkarya, dan berinvestasi untuk masa depan.
 
 ---
 
-> Last updated: 2026-12-03
+> Last updated: 2026-12-05
 
 ## Program Unggulan Kami
 
@@ -2866,7 +2874,7 @@ Di tengah hiruk-pikuk kota, TropicYou hadir sebagai ruang untuk kembali terhubun
 17 February 2026
 [Investasi Aman di Malang Kota – Tanah Kavling 790 m² SHM, Strategis, Siap Bangun](/dijual/tanah/kavling/malang_kota/2026/02/17/investasi-aman-di-malang-kota-tanah-kavling-790-shm-siap-bangun/)
 
- ![Jual Tanah Bisa Untuk Kavling Strategis Siap Bangun, Sukun, Malang Kota](assets/img/rumah/arah_timur.webp)
+ ![Jual Tanah Bisa Untuk Kavling Strategis Siap Bangun, Sukun, Malang Kota](assets/img/tanah/Tanah_Dijual_Malang.webp)
 
 17 February 2026
 [Jual Tanah Bisa Untuk Kavling Strategis Siap Bangun, Sukun, Malang Kota](/dijual/tanah/malang_kota/2026/02/17/di-jual-tanah-untuk-kavling-strategis-di-malang-kota-siap-bangun/)
@@ -2875,7 +2883,7 @@ Di tengah hiruk-pikuk kota, TropicYou hadir sebagai ruang untuk kembali terhubun
 
 ---
 
-> Last updated: 2026-12-03
+> Last updated: 2026-12-05
 
 <!DOCTYPE html>
 <html>
@@ -2978,7 +2986,7 @@ Di tengah hiruk-pikuk kota, TropicYou hadir sebagai ruang untuk kembali terhubun
 
 > Kebijakan pengembalian barang dan refund untuk pembelian properti, produk herbal, dan barang lainnya di TropicYou. Baca syarat dan ketentuan sebelum membeli.
 
-> Last updated: 2026-12-03
+> Last updated: 2026-12-05
 
 # Kebijakan Pengembalian Barang & Refund
 

@@ -1,4 +1,4 @@
-> Last updated: 2026-12-03
+> Last updated: 2026-12-05
 
 ## Program Unggulan Kami
 
@@ -17,7 +17,7 @@
 17 February 2026
 [Investasi Aman di Malang Kota – Tanah Kavling 790 m² SHM, Strategis, Siap Bangun](/dijual/tanah/kavling/malang_kota/2026/02/17/investasi-aman-di-malang-kota-tanah-kavling-790-shm-siap-bangun/)
 
- ![Jual Tanah Bisa Untuk Kavling Strategis Siap Bangun, Sukun, Malang Kota](assets/img/rumah/arah_timur.webp)
+ ![Jual Tanah Bisa Untuk Kavling Strategis Siap Bangun, Sukun, Malang Kota](assets/img/tanah/Tanah_Dijual_Malang.webp)
 
 17 February 2026
 [Jual Tanah Bisa Untuk Kavling Strategis Siap Bangun, Sukun, Malang Kota](/dijual/tanah/malang_kota/2026/02/17/di-jual-tanah-untuk-kavling-strategis-di-malang-kota-siap-bangun/)

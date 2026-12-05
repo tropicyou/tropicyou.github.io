@@ -18,7 +18,7 @@ Investasi Aman di Malang Kota – Tanah Kavling 790 m² SHM, Strategis, Siap Ban
 
 _location\_on_Bandungrejosari, Sukun, Malang Kota
 
- ![Greenhouse 6x12 meter dan pemandangan gunung di atas tanah kavling Malang Kota](/assets/img/rumah/view_g-kawi_b2.webp)
+ ![Greenhouse 6x12 meter dan pemandangan gunung di atas tanah kavling Malang Kota](/assets/img/tanah/Tanah_Dijual_Malang.webp)
  850 Juta 
 NEGO • Tanpa Perantara
 
