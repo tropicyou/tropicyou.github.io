@@ -103,7 +103,7 @@ _map_ Lokasi Strategis
 Lokasi strategis: dekat dengan pusat perkantoran, bank, pasar, dan akses jalan utama Bojonegoro.
 
 Hubungi Pemilik Sekarang!
-[_chat_ WhatsApp Sekarang](https://wa.me/6282139997297)
+[_chat_ WhatsApp Sekarang](https://wa.me/6287765451798)
 
 \* Flash Sale – Harga Spesial untuk pembeli pertama
 
