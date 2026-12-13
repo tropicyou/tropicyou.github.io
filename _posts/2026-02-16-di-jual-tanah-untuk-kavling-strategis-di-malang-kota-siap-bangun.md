@@ -115,7 +115,7 @@ keywords:
     </div>
     
     <div class="image-container">
-    <img src="/assets/img/tanah/Tanah_SHM.webp" 
+    <img src="/assets/img/tanah/Tanah_Murah_Malang.webp" 
          alt="Tanah SHM 790 m² siap bangun untuk kavling strategis di Bandungrejosari, Sukun, Malang Kota" 
          class="main-image">
     <div class="price-tag">
