@@ -254,7 +254,7 @@ keywords:
         
         <div class="contact-section">
             <div class="contact-title">Hubungi Pemilik Sekarang!</div>
-            <a href="https://wa.me/6282139997297" class="wa-button" target="_blank">
+            <a href="https://wa.me/6287765451798" class="wa-button" target="_blank">
                 <i class="material-icons">chat</i>
                 WhatsApp Sekarang
             </a>

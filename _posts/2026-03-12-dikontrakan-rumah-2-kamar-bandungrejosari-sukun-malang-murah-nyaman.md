@@ -1,4 +1,5 @@
 ---
+published: false
 title: Kontrakan Murah 2 Kamar Bandungrejosari Sukun Malang - Sewa 8 Juta/Tahun
 layout: post
 category:
