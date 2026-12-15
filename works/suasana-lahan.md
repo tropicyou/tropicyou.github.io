@@ -1,6 +1,6 @@
 # Suasana Lahan
 
-> Last updated: 2026-12-13
+> Last updated: 2026-12-15
 
 description: "Lokasi strategis di Bandungrejosari, Sukun, Malang Kota. Mepet perumahan padat, cocok untuk investasi atau hunian."
 details:

@@ -1,6 +1,6 @@
 > Kebijakan pengembalian barang dan refund untuk pembelian properti, produk herbal, dan barang lainnya di TropicYou. Baca syarat dan ketentuan sebelum membeli.
 
-> Last updated: 2026-12-13
+> Last updated: 2026-12-15
 
 # Kebijakan Pengembalian Barang & Refund
 

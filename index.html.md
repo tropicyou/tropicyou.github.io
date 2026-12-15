@@ -1,4 +1,4 @@
-> Last updated: 2026-12-13
+> Last updated: 2026-12-15
 
 ## Program Unggulan Kami
 
@@ -11,6 +11,11 @@
 
 27 February 2026
 [Rumah Dijual Murah Cluster Bandungrejosari Sukun Kota Malang Type 54](/dijual/rumah/malang_kota/2026/02/27/rumah-dijual-murah-cluster-bandungrejosari-sukun-malang-type-54/)
+
+ ![7 Ide Usaha dari Tanah 790 m² di Sukun Malang Kota: Pergudangan, Lahan Parkir, Kolam Renang hingga Pujasera](assets/img/tanah/Tanah_Dijual_Malang.webp)
+
+18 February 2026
+[7 Ide Usaha dari Tanah 790 m² di Sukun Malang Kota: Pergudangan, Lahan Parkir, Kolam Renang hingga Pujasera](/dijual/tanah/malang_kota/2026/02/18/ide-usaha-tanah-790-m2-sukun-malang-kota/)
 
  ![Investasi Aman di Malang Kota – Tanah Kavling 790 m² SHM, Strategis, Siap Bangun](assets/img/rumah/arah_timur.webp)
 
